@@ -68,4 +68,6 @@ app.get("/api/crawl", async (req, res) => {
   }
 });
 
-const PORT
+const PORT = process.env.PORT || 10000;
+app.listen(PORT, () => console.log(`SEO proxy listening on port ${PORT}`));
+
